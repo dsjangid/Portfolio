@@ -1,0 +1,264 @@
+{
+  "personal": {
+    "name": "Divyansh Jangid",
+    "initials": "DJ",
+    "headline": "Full-Stack Systems Developer & Embedded Firmware Engineer",
+    "location": "Jaipur, Rajasthan, India",
+    "email": "dsj654@gmail.com",
+    "whatsappNumber": "919828284838",
+    "github": "https://github.com/dsjangid",
+    "linkedin": "https://www.linkedin.com/in/divyansh-jangid/",
+    "college": "JECRC Foundation",
+    "degree": "B.Tech in Electronics & Communication Engineering",
+    "cgpa": "8.4",
+    "status": "Available for Remote Internships & Freelance Projects",
+    "bio": "Engineered at the intersection of high-performance Full-Stack Web Applications and Bare-Metal Embedded Systems. Passionate about building robust backend APIs, responsive dynamic web apps, and low-latency IoT micro-controller firmware."
+  },
+  "metrics": [
+    {
+      "label": "Verified Repos",
+      "value": "6+",
+      "subtext": "Public on GitHub"
+    },
+    {
+      "label": "Academic Standing",
+      "value": "8.4 CGPA",
+      "subtext": "ECE Dept @ JECRC"
+    },
+    {
+      "label": "B2B Prospects Reached",
+      "value": "100+",
+      "subtext": "Outreach Campaign"
+    },
+    {
+      "label": "Firmware & Web Code",
+      "value": "100%",
+      "subtext": "Tested & Deployed"
+    }
+  ],
+  "skills": [
+    {
+      "name": "C / Bare-Metal C",
+      "category": "embedded",
+      "level": 90,
+      "tag": "Firmware Core",
+      "icon": "\u26a1"
+    },
+    {
+      "name": "ESP32 & STM32",
+      "category": "embedded",
+      "level": 88,
+      "tag": "Microcontrollers",
+      "icon": "\ud83d\udd0c"
+    },
+    {
+      "name": "FreeRTOS & MQTT",
+      "category": "embedded",
+      "level": 85,
+      "tag": "IoT Protocols",
+      "icon": "\ud83d\udce1"
+    },
+    {
+      "name": "HTML5 / CSS3 / JS (ES6+)",
+      "category": "web",
+      "level": 92,
+      "tag": "Frontend Core",
+      "icon": "\ud83c\udf10"
+    },
+    {
+      "name": "React.js & Next.js",
+      "category": "web",
+      "level": 84,
+      "tag": "Web Frameworks",
+      "icon": "\u269b\ufe0f"
+    },
+    {
+      "name": "Python (Flask / FastAPI)",
+      "category": "backend",
+      "level": 86,
+      "tag": "Backend APIs",
+      "icon": "\ud83d\udc0d"
+    },
+    {
+      "name": "SQLite & PostgreSQL",
+      "category": "backend",
+      "level": 80,
+      "tag": "Databases",
+      "icon": "\ud83d\uddc4\ufe0f"
+    },
+    {
+      "name": "Git & GitHub Automation",
+      "category": "tools",
+      "level": 90,
+      "tag": "DevOps & CI/CD",
+      "icon": "\ud83d\udc19"
+    },
+    {
+      "name": "Wokwi & PlatformIO",
+      "category": "tools",
+      "level": 88,
+      "tag": "Simulation Tools",
+      "icon": "\ud83d\udee0\ufe0f"
+    }
+  ],
+  "projects": [
+    {
+      "title": "ST Nucleo-C031C6 Bare-Metal LED Driver",
+      "category": "Embedded Systems",
+      "summary": "Bare-metal C LED blink driver for ST Nucleo-C031C6 (ARM Cortex-M0+) built from first principles using memory-mapped registers (RCC_IOPENR, GPIOA_MODER), bitwise ops (|=, &= ~), and volatile semantics in Wokwi.",
+      "tech": [
+        "Bare-Metal C",
+        "STM32",
+        "ARM Cortex-M0+",
+        "Memory Registers",
+        "Volatile"
+      ],
+      "metric": "Register-Level Execution",
+      "github": "https://github.com/dsjangid",
+      "demo": "https://wokwi.com/projects/424364426569766913",
+      "linkedin": "https://www.linkedin.com/posts/divyansh-jangid_embeddedsystems-firmwaredevelopment-arm-ugcPost-7491214034516676609-H93z/",
+      "image": "assets/projects/stm32_baremetal.svg",
+      "badge": "STM32 Bare-Metal"
+    },
+    {
+      "title": "ESP32 Web-Controlled IoT RC Car",
+      "category": "Embedded Systems",
+      "summary": "IoT RC Car built using ESP32, web dashboard, and HiveMQ MQTT over WebSockets. Features real-time keyboard steering, inertia acceleration/braking model, ultrasonic sensor collision avoidance, and battery telemetry.",
+      "tech": [
+        "ESP32",
+        "C++",
+        "MQTT",
+        "WebSockets",
+        "Wokwi",
+        "Ultrasonic Sensor"
+      ],
+      "metric": "Sub-50ms Telemetry Stream",
+      "github": "https://github.com/dsjangid/RCC-CAR-RESP32",
+      "demo": "https://wokwi.com",
+      "linkedin": "https://www.linkedin.com/posts/divyansh-jangid_embeddedsystems-esp32-iot-ugcPost-7484247003644833792-ciuu/",
+      "image": "assets/projects/esp32_rc_car.svg",
+      "badge": "ESP32 + MQTT"
+    },
+    {
+      "title": "AeroSmart ESP32 Home Automation Hub",
+      "category": "Embedded Systems",
+      "summary": "ESP32-based home automation system controlling appliances via web dashboard using HiveMQ MQTT. Includes dynamic relay pin configuration, Wokwi simulation, and a Python test simulator.",
+      "tech": [
+        "ESP32",
+        "Embedded C",
+        "MQTT HiveMQ",
+        "Python Simulator",
+        "HTML/CSS Dashboard"
+      ],
+      "metric": "Dynamic Relay Control",
+      "github": "https://github.com/dsjangid/IOT-home-automation",
+      "demo": "https://github.com/dsjangid/IOT-home-automation",
+      "linkedin": "https://www.linkedin.com/posts/divyansh-jangid_esp32-embeddedsystems-iot-ugcPost-7483950140094025728-0C9I/",
+      "image": "assets/projects/aerosmart_iot.svg",
+      "badge": "Smart Home IoT"
+    },
+    {
+      "title": "Smart Environment Monitoring System",
+      "category": "Embedded Systems",
+      "summary": "IoT system measuring temperature and humidity with a DHT22 sensor on ESP32. Transmits data over Wi-Fi/MQTT to Python Flask REST API, SQLite database, and Chart.js web dashboard with CSV export.",
+      "tech": [
+        "ESP32",
+        "DHT22",
+        "Flask API",
+        "Python",
+        "SQLite",
+        "Chart.js"
+      ],
+      "metric": "Live Data & CSV Export",
+      "github": "https://github.com/dsjangid/SmartEnvironmentMonitor",
+      "demo": "https://github.com/dsjangid/SmartEnvironmentMonitor",
+      "linkedin": "https://www.linkedin.com/posts/divyansh-jangid_embeddedsystems-iot-esp32-ugcPost-7482429800180011008-7JoI/",
+      "image": "assets/projects/smart_env_monitor.svg",
+      "badge": "Live Sensor Logging"
+    },
+    {
+      "title": "ESP32 Wokwi Sensor Simulation",
+      "category": "Embedded Systems",
+      "summary": "Interactive Wokwi circuit simulation connecting digital sensors to an ESP32 microcontroller, applying foundational IoT data flow and digital transformation concepts learned from Cisco Networking Academy's Introduction to IoT course.",
+      "tech": [
+        "ESP32",
+        "Sensors",
+        "Wokwi Simulation",
+        "Cisco IoT"
+      ],
+      "metric": "Cisco IoT Course Project",
+      "github": "https://github.com/dsjangid",
+      "demo": "https://wokwi.com",
+      "linkedin": "https://www.linkedin.com/posts/divyansh-jangid_embeddedsystems-firmwareengineering-microcontrollers-ugcPost-7480483131993522176-9hwD/",
+      "image": "assets/projects/cisco_mcu_firmware.svg",
+      "badge": "Cisco IoT Certified"
+    },
+    {
+      "title": "Elementary Science Academy Official Website",
+      "category": "Web Architecture",
+      "summary": "Official multi-page website and ESAT (Elementary Scholarship Admission Test) portal designed and built in 17 days. Features Google Forms registration workflow, faculty showcases, and course pages.",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Tailwind CSS",
+        "Google Forms Workflow"
+      ],
+      "metric": "17-Day Production Build",
+      "github": "https://github.com/dsjangid",
+      "demo": "https://github.com/dsjangid",
+      "linkedin": "https://www.linkedin.com/posts/divyansh-jangid_webdevelopment-frontend-tailwindcss-ugcPost-7480241927787917314-L_gM/",
+      "image": "assets/projects/elementary_academy.svg",
+      "badge": "17-Day Production Launch"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Electronics & Communication Engineering",
+      "organization": "JECRC Foundation, Jaipur",
+      "period": "2024 - 2028 (2nd Year Current)",
+      "description": "Focusing on Microcontrollers, Digital Electronics, Signals & Systems, and Embedded Hardware Architecture. Current CGPA: 8.4."
+    },
+    {
+      "title": "Cisco IoT MCU Firmware Certification",
+      "organization": "Cisco Networking Academy",
+      "period": "2026",
+      "description": "Built bare-metal CRC-8 bitwise checksum firmware, Power-On Self-Test (POST) state machines, non-blocking millis() schedulers, and ISR hardware interrupts."
+    },
+    {
+      "title": "IBM Cloud Computing Credentials",
+      "organization": "IBM SkillsBuild",
+      "period": "2026",
+      "description": "Certified in cloud architecture fundamentals, RESTful API integrations, and cloud storage paradigms."
+    },
+    {
+      "title": "Google Gemini Certified Student",
+      "organization": "Google for Education",
+      "period": "2026",
+      "description": "Demonstrated expertise in AI-assisted developer workflows, prompt engineering, and modern automated coding paradigms."
+    }
+  ],
+  "services": [
+    {
+      "id": "web-dev",
+      "title": "Custom Business Websites & PWAs",
+      "priceRange": "\u20b92,999 - \u20b95,999",
+      "timeframe": "24 - 48 Hours",
+      "description": "High-converting, mobile-ready websites for local cafes, clinics, shops, and coaching institutes with 1-click WhatsApp booking & Google Maps integration."
+    },
+    {
+      "id": "saas-app",
+      "title": "Full-Stack Web Apps & Portals",
+      "priceRange": "\u20b96,999 - \u20b912,999",
+      "timeframe": "3 - 5 Days",
+      "description": "Custom dynamic web applications, customer portals, database schemas, user accounts, and automated admin dashboards."
+    },
+    {
+      "id": "iot-firmware",
+      "title": "ESP32 / STM32 IoT Firmware & Prototypes",
+      "priceRange": "\u20b94,999 - \u20b99,999",
+      "timeframe": "3 - 4 Days",
+      "description": "Bare-metal C/C++ micro-controller firmware, MQTT telemetry streams, Wokwi simulation proofs, and remote device controls."
+    }
+  ]
+}

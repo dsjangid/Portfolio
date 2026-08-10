@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="800" height="450" fill="#111827"/>
+  <rect x="140" y="70" width="520" height="310" rx="16" fill="#1f2937" stroke="#fbbf24" stroke-width="2"/>
+  <text x="400" y="120" fill="#fbbf24" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle">ESP32 Wokwi Sensor Simulation</text>
+  <rect x="180" y="160" width="440" height="140" rx="8" fill="#111827" stroke="#374151"/>
+  <text x="200" y="195" fill="#34d399" font-family="monospace" font-size="14">✓ Digital Sensor Data Transmission</text>
+  <text x="200" y="225" fill="#60a5fa" font-family="monospace" font-size="14">✓ Wokwi ESP32 Circuit Simulation</text>
+  <text x="200" y="255" fill="#f472b6" font-family="monospace" font-size="14">✓ Foundational IoT Data Workflows</text>
+  <text x="400" y="345" fill="#d1d5db" font-family="sans-serif" font-size="14" text-anchor="middle">Cisco Networking Academy — Introduction to IoT</text>
+</svg>
